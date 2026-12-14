@@ -148,6 +148,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
   );
   const galleryImages = [product.image, ...product.gallery];
   const productDetail = getProductDetail(product);
+  const supplyLabel = product.supplyType === "original" ? "Original product" : product.supplyType === "equipment" ? "Printing equipment" : "Compatible replacement supply for B2B procurement";
   const productDescription = getProductLongDescription(product);
   const productImageAlt = getProductImageAlt(product);
   const productType = getProductTypeText(product);
@@ -351,7 +352,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
               <DetailCard
                 icon={Factory}
                 title="Product Type"
-                text={`Product type: ${productType}. This item belongs to the ${product.category} category and is supplied for ${product.brand} compatible applications.`}
+                text={`Product type: ${productType}. This item belongs to the ${product.category} category and is supplied for ${product.brand} printing applications.`}
               />
               <DetailCard
                 icon={Factory}
@@ -393,7 +394,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                 <SpecRow label="Application" value={productDetail.application} />
                 <SpecRow label="Quality Inspection" value={productDetail.quality} />
                 <SpecRow label="Packing & Shipment" value={productDetail.packing} />
-                <SpecRow label="Supply Type" value="Compatible replacement supply for B2B procurement" />
+                <SpecRow label="Supply Type" value={supplyLabel} />
                 <SpecRow label="Recommended Inquiry Info" value="Model number, quantity, destination country and packing request" />
               </div>
             </div>
@@ -1214,6 +1215,15 @@ function SpecRow({ label, value }: { label: string; value: string }) {
 }
 
 function getProductDetail(product: Product) {
+  if (product.supplyType === "original" || product.supplyType === "equipment") {
+    return {
+      overview: product.summary,
+      application: product.features.join(". "),
+      compatibility: "Send the exact machine model, part code, regional version and required quantity for confirmation before ordering.",
+      quality: "Request current product photos, batch details and packing condition before order confirmation.",
+      packing: "Confirm original packaging, set contents and export carton requirements with our team."
+    };
+  }
   const categoryCopy: Record<string, { application: string; compatibility: string; quality: string }> = {
     "Toner Cartridge": {
       application:

@@ -12,9 +12,367 @@ export type Product = {
   unit: string;
   summary: string;
   features: string[];
+  supplyType?: "original" | "compatible" | "equipment";
 };
 
-export const products = [
+export const products: Product[] = [
+{
+  "id": "1602030634875",
+  "slug": "alibaba-1602030634875",
+  "name": "Original HP Indigo ElectroInk Violet, Orange and Green for 3000 4000 5000 7000 7500 7600",
+  "category": "Digital Press Ink",
+  "brand": "HP Indigo",
+  "price": "$25 / piece",
+  "moq": "1 piece",
+  "sold180": 0,
+  "image": "/images/products/alibaba-1602030634875.webp",
+  "gallery": [
+    "/images/products/alibaba-1602030634875.webp"
+  ],
+  "unit": "piece",
+  "summary": "Original HP Indigo ElectroInk Violet, Orange and Green for 3000 4000 5000 7000 7500 7600. Listed price: $25 per piece; minimum order: 1 piece. Send your model, required quantity and destination for current availability and shipping quotation.",
+  "features": [
+    "Original HP ElectroInk; color options: Violet, Orange and Green",
+    "For Indigo 3000, 4000, 5000, 7000, 7500 and 7600 series; confirm press configuration and color code"
+  ],
+  "supplyType": "original"
+},
+{
+  "id": "1602030619949",
+  "slug": "alibaba-1602030619949",
+  "name": "Original HP Indigo ElectroInk Calibration Cartridge Y8N08A",
+  "category": "Digital Press Ink",
+  "brand": "HP Indigo",
+  "price": "$25 / piece",
+  "moq": "1 piece",
+  "sold180": 0,
+  "image": "/images/products/alibaba-1602030619949.webp",
+  "gallery": [
+    "/images/products/alibaba-1602030619949.webp"
+  ],
+  "unit": "piece",
+  "summary": "Original HP Indigo ElectroInk Calibration Cartridge Y8N08A. Listed price: $25 per piece; minimum order: 1 piece. Send your model, required quantity and destination for current availability and shipping quotation.",
+  "features": [
+    "Original calibration cartridge, reference Y8N08A",
+    "For Indigo 3000, 4000, 5000, 7000, 7500 and 7600 digital presses"
+  ],
+  "supplyType": "original"
+},
+{
+  "id": "1602030049435",
+  "slug": "alibaba-1602030049435",
+  "name": "Original Xerox Color 800 1000 Press Dry Toner CMYK Set",
+  "category": "Toner Cartridge",
+  "brand": "Xerox",
+  "price": "$480 / piece",
+  "moq": "1 piece",
+  "sold180": 0,
+  "image": "/images/products/alibaba-1602030049435.webp",
+  "gallery": [
+    "/images/products/alibaba-1602030049435.webp"
+  ],
+  "unit": "piece",
+  "summary": "Original Xerox Color 800 1000 Press Dry Toner CMYK Set. Listed price: $480 per piece; minimum order: 1 piece. Send your model, required quantity and destination for current availability and shipping quotation.",
+  "features": [
+    "Original dry toner for Xerox Color 800 and 1000 Press",
+    "CMYK set option; confirm set contents before quotation"
+  ],
+  "supplyType": "original"
+},
+{
+  "id": "1601922240304",
+  "slug": "alibaba-1601922240304",
+  "name": "BP-CT70 Compatible CMYK Toner Cartridge for Sharp BP-50C 70C",
+  "category": "Toner Cartridge",
+  "brand": "Sharp",
+  "price": "$40-42 / piece",
+  "moq": "1 piece",
+  "sold180": 0,
+  "image": "/images/products/alibaba-1601922240304.webp",
+  "gallery": [
+    "/images/products/alibaba-1601922240304.webp"
+  ],
+  "unit": "piece",
+  "summary": "BP-CT70 Compatible CMYK Toner Cartridge for Sharp BP-50C 70C. Listed price: $40-42 per piece; minimum order: 1 piece. Send your model, required quantity and destination for current availability and shipping quotation.",
+  "features": [
+    "BP-CT70 compatible toner cartridge",
+    "Black, cyan, magenta and yellow options for BP-50C / 70C series"
+  ],
+  "supplyType": "compatible"
+},
+{
+  "id": "1601921748328",
+  "slug": "alibaba-1601921748328",
+  "name": "Compatible IU211 DR316 Black for Konica Minolta Bizhub C203 C253 C353",
+  "category": "Copier Spare Parts",
+  "brand": "Konica Minolta",
+  "price": "$45.12-48 / piece",
+  "moq": "1 piece",
+  "sold180": 0,
+  "image": "/images/products/alibaba-1601921748328.webp",
+  "gallery": [
+    "/images/products/alibaba-1601921748328.webp"
+  ],
+  "unit": "piece",
+  "summary": "Compatible IU211 DR316 Black for Konica Minolta Bizhub C203 C253 C353. Listed price: $45.12-48 per piece; minimum order: 1 piece. Send your model, required quantity and destination for current availability and shipping quotation.",
+  "features": [
+    "Listed part references: IU211 / DR316, black",
+    "For Bizhub C203, C253 and C353; send part photo to confirm assembly"
+  ],
+  "supplyType": "compatible"
+},
+{
+  "id": "1601921736333",
+  "slug": "alibaba-1601921736333",
+  "name": "Compatible Ricoh Aficio MP4000 MP5000 MP5500 MP6000 MP6500 Fuser Film Sleeve",
+  "category": "Copier Spare Parts",
+  "brand": "Ricoh",
+  "price": "$20.68-22 / piece",
+  "moq": "1 piece",
+  "sold180": 0,
+  "image": "/images/products/alibaba-1601921736333.webp",
+  "gallery": [
+    "/images/products/alibaba-1601921736333.webp"
+  ],
+  "unit": "piece",
+  "summary": "Compatible Ricoh Aficio MP4000 MP5000 MP5500 MP6000 MP6500 Fuser Film Sleeve. Listed price: $20.68-22 per piece; minimum order: 1 piece. Send your model, required quantity and destination for current availability and shipping quotation.",
+  "features": [
+    "Compatible fuser film sleeve replacement",
+    "For Aficio MP4000, MP5000, MP5500, MP6000 and MP6500; confirm sleeve specification"
+  ],
+  "supplyType": "compatible"
+},
+{
+  "id": "1601977245486",
+  "slug": "alibaba-1601977245486",
+  "name": "Compatible Sharp BP-20C20T CMYK Toner Cartridge 375g 190g",
+  "category": "Toner Cartridge",
+  "brand": "Sharp",
+  "price": "$9.70-10 / piece",
+  "moq": "1 piece",
+  "sold180": 0,
+  "image": "/images/products/alibaba-1601977245486.webp",
+  "gallery": [
+    "/images/products/alibaba-1601977245486.webp"
+  ],
+  "unit": "piece",
+  "summary": "Compatible Sharp BP-20C20T CMYK Toner Cartridge 375g 190g. Listed price: $9.70-10 per piece; minimum order: 1 piece. Send your model, required quantity and destination for current availability and shipping quotation.",
+  "features": [
+    "Black and color toner options for Sharp BP-20 series",
+    "Listed toner weights: 375g / 190g; confirm color and cartridge version"
+  ],
+  "supplyType": "compatible"
+},
+{
+  "id": "1601975144850",
+  "slug": "alibaba-1601975144850",
+  "name": "New Original Konica Minolta TN622 Toner Set EU CN for PRESS C1085 C1100 C6085 C6100",
+  "category": "Toner Cartridge",
+  "brand": "Konica Minolta",
+  "price": "$315-330 / set",
+  "moq": "1 set",
+  "sold180": 0,
+  "image": "/images/products/alibaba-1601975144850.webp",
+  "gallery": [
+    "/images/products/alibaba-1601975144850.webp"
+  ],
+  "unit": "set",
+  "summary": "New Original Konica Minolta TN622 Toner Set EU CN for PRESS C1085 C1100 C6085 C6100. Listed price: $315-330 per set; minimum order: 1 set. Send your model, required quantity and destination for current availability and shipping quotation.",
+  "features": [
+    "New original TN622 toner, EU / CN version options",
+    "For Bizhub PRESS C1085, C1100, C6085 and C6100; confirm region and set contents"
+  ],
+  "supplyType": "original"
+},
+{
+  "id": "1601948791896",
+  "slug": "alibaba-1601948791896",
+  "name": "TK1120 Compatible Black Toner Cartridge for Kyocera FS1060DN",
+  "category": "Toner Cartridge",
+  "brand": "Kyocera",
+  "price": "$2 / piece",
+  "moq": "1 piece",
+  "sold180": 0,
+  "image": "/images/products/alibaba-1601948791896.webp",
+  "gallery": [
+    "/images/products/alibaba-1601948791896.webp"
+  ],
+  "unit": "piece",
+  "summary": "TK1120 Compatible Black Toner Cartridge for Kyocera FS1060DN. Listed price: $2 per piece; minimum order: 1 piece. Send your model, required quantity and destination for current availability and shipping quotation.",
+  "features": [
+    "Compatible TK1120 black toner cartridge",
+    "Listed toner weight: 100g; confirm exact printer model and regional cartridge code"
+  ],
+  "supplyType": "compatible"
+},
+{
+  "id": "1601863767748",
+  "slug": "alibaba-1601863767748",
+  "name": "Q2612A Compatible Toner Cartridge for HP 1020 Plus 1010 M1005 1018",
+  "category": "Toner Cartridge",
+  "brand": "HP",
+  "price": "$2.92-4.40 / piece",
+  "moq": "1 piece",
+  "sold180": 0,
+  "image": "/images/products/alibaba-1601863767748.webp",
+  "gallery": [
+    "/images/products/alibaba-1601863767748.webp"
+  ],
+  "unit": "piece",
+  "summary": "Q2612A Compatible Toner Cartridge for HP 1020 Plus 1010 M1005 1018. Listed price: $2.92-4.40 per piece; minimum order: 1 piece. Send your model, required quantity and destination for current availability and shipping quotation.",
+  "features": [
+    "Compatible Q2612A black toner cartridge",
+    "Standard, refill and capacity options; confirm selected variant and yield before ordering"
+  ],
+  "supplyType": "compatible"
+},
+{
+  "id": "1601952368251",
+  "slug": "alibaba-1601952368251",
+  "name": "Compatible Ricoh IM C320 CMYK Toner Cartridge",
+  "category": "Toner Cartridge",
+  "brand": "Ricoh",
+  "price": "$10 / piece",
+  "moq": "1 piece",
+  "sold180": 0,
+  "image": "/images/products/alibaba-1601952368251.webp",
+  "gallery": [
+    "/images/products/alibaba-1601952368251.webp"
+  ],
+  "unit": "piece",
+  "summary": "Compatible Ricoh IM C320 CMYK Toner Cartridge. Listed price: $10 per piece; minimum order: 1 piece. Send your model, required quantity and destination for current availability and shipping quotation.",
+  "features": [
+    "Black, cyan, yellow and magenta options for Ricoh IM C320",
+    "Listed reference: EDP 842634; confirm color-specific part code"
+  ],
+  "supplyType": "compatible"
+},
+{
+  "id": "1601948838605",
+  "slug": "alibaba-1601948838605",
+  "name": "EBS260 Handjet Handheld Inkjet Coding Printer for Traceability Marking",
+  "category": "Handheld Inkjet Printer",
+  "brand": "EBS",
+  "price": "$2030 / piece",
+  "moq": "1 piece",
+  "sold180": 0,
+  "image": "/images/products/alibaba-1601948838605.webp",
+  "gallery": [
+    "/images/products/alibaba-1601948838605.webp"
+  ],
+  "unit": "piece",
+  "summary": "EBS260 Handjet Handheld Inkjet Coding Printer for Traceability Marking. Listed price: $2030 per piece; minimum order: 1 piece. Send your model, required quantity and destination for current availability and shipping quotation.",
+  "features": [
+    "Model EBS-260 handheld inkjet coding gun",
+    "For industrial traceability coding; confirm substrate, ink and marking requirements"
+  ],
+  "supplyType": "equipment"
+},
+{
+  "id": "1601948560679",
+  "slug": "alibaba-1601948560679",
+  "name": "Original HP Indigo White ElectroInk Q4291A 1900g for 6000 8000 Series",
+  "category": "Digital Press Ink",
+  "brand": "HP Indigo",
+  "price": "$85 / piece",
+  "moq": "1 piece",
+  "sold180": 0,
+  "image": "/images/products/alibaba-1601948560679.webp",
+  "gallery": [
+    "/images/products/alibaba-1601948560679.webp"
+  ],
+  "unit": "piece",
+  "summary": "Original HP Indigo White ElectroInk Q4291A 1900g for 6000 8000 Series. Listed price: $85 per piece; minimum order: 1 piece. Send your model, required quantity and destination for current availability and shipping quotation.",
+  "features": [
+    "Original white ElectroInk, reference Q4291A, 1900g",
+    "For HP Indigo 6000 / 8000 series; confirm press configuration, batch condition and availability"
+  ],
+  "supplyType": "original"
+},
+{
+  "id": "1601921647875",
+  "slug": "alibaba-1601921647875",
+  "name": "Compatible Sharp MX-61NT MX-61CT Toner for MX-M3050 3070 3550 3570 4050 5050",
+  "category": "Toner Cartridge",
+  "brand": "Sharp",
+  "price": "$19.74-21 / piece",
+  "moq": "1 piece",
+  "sold180": 0,
+  "image": "/images/products/alibaba-1601921647875.webp",
+  "gallery": [
+    "/images/products/alibaba-1601921647875.webp"
+  ],
+  "unit": "piece",
+  "summary": "Compatible Sharp MX-61NT MX-61CT Toner for MX-M3050 3070 3550 3570 4050 5050. Listed price: $19.74-21 per piece; minimum order: 1 piece. Send your model, required quantity and destination for current availability and shipping quotation.",
+  "features": [
+    "Compatible MX-61NT / MX-61CT toner",
+    "For listed Sharp MX series; confirm machine model and color"
+  ],
+  "supplyType": "compatible"
+},
+{
+  "id": "1601921637947",
+  "slug": "alibaba-1601921637947",
+  "name": "Compatible Ricoh MPC2030 MPC2503 Toner Cartridge for MPC2003 MPC2503 MPC2004 MPC2504",
+  "category": "Toner Cartridge",
+  "brand": "Ricoh",
+  "price": "$17.40-18.50 / piece",
+  "moq": "1 piece",
+  "sold180": 0,
+  "image": "/images/products/alibaba-1601921637947.webp",
+  "gallery": [
+    "/images/products/alibaba-1601921637947.webp"
+  ],
+  "unit": "piece",
+  "summary": "Compatible Ricoh MPC2030 MPC2503 Toner Cartridge for MPC2003 MPC2503 MPC2004 MPC2504. Listed price: $17.40-18.50 per piece; minimum order: 1 piece. Send your model, required quantity and destination for current availability and shipping quotation.",
+  "features": [
+    "Compatible MPC2030 / MPC2503 toner cartridge",
+    "CMYK options; confirm exact Ricoh machine and cartridge code"
+  ],
+  "supplyType": "compatible"
+},
+{
+  "id": "1601921730370",
+  "slug": "alibaba-1601921730370",
+  "name": "Compatible Brother TN2510 Toner Cartridge for HL-L2400DW DCP-L2500DW MFC-L2700DW",
+  "category": "Toner Cartridge",
+  "brand": "Brother",
+  "price": "$9.21-9.80 / piece",
+  "moq": "1 piece",
+  "sold180": 0,
+  "image": "/images/products/alibaba-1601921730370.webp",
+  "gallery": [
+    "/images/products/alibaba-1601921730370.webp"
+  ],
+  "unit": "piece",
+  "summary": "Compatible Brother TN2510 Toner Cartridge for HL-L2400DW DCP-L2500DW MFC-L2700DW. Listed price: $9.21-9.80 per piece; minimum order: 1 piece. Send your model, required quantity and destination for current availability and shipping quotation.",
+  "features": [
+    "Compatible TN2510 toner cartridge",
+    "Confirm printer regional version and cartridge code before ordering"
+  ],
+  "supplyType": "compatible"
+},
+{
+  "id": "1601921686699",
+  "slug": "alibaba-1601921686699",
+  "name": "Compatible Xerox Fuser Unit 126K36521 126K30504 126K30502 for 550 560 570 C60 C70 C75 J75 700",
+  "category": "Fuser Unit",
+  "brand": "Xerox",
+  "price": "$79.90-85 / piece",
+  "moq": "1 piece",
+  "sold180": 0,
+  "image": "/images/products/alibaba-1601921686699.webp",
+  "gallery": [
+    "/images/products/alibaba-1601921686699.webp"
+  ],
+  "unit": "piece",
+  "summary": "Compatible Xerox Fuser Unit 126K36521 126K30504 126K30502 for 550 560 570 C60 C70 C75 J75 700. Listed price: $79.90-85 per piece; minimum order: 1 piece. Send your model, required quantity and destination for current availability and shipping quotation.",
+  "features": [
+    "Compatible replacement fuser assembly; references 126K36521 / 126K30504 / 126K30502",
+    "For listed Xerox Color models; confirm voltage and machine configuration"
+  ],
+  "supplyType": "compatible"
+},
   {
     "id": "eve-ricoh-im2510-toner-cartridge",
     "slug": "ricoh-im2510-toner-cartridge-supplier",
@@ -14629,7 +14987,8 @@ const preferredProductCategoryOrder = [
   "Fuser Unit",
   "Developer Unit",
   "Copier Machine",
-  "Copier Spare Parts"
+  "Copier Spare Parts",
+  "Handheld Inkjet Printer"
 ];
 
 export const productCatalogCategories = preferredProductCategoryOrder.filter((category) =>

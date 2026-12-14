@@ -154,6 +154,9 @@ export function getProductCompatibleModels(product: Product) {
 }
 
 export function getProductPackageSummary(product: Product) {
+  if (product.supplyType === "original" || product.supplyType === "equipment") {
+    return `Minimum order: ${product.moq}. Listed reference price: ${product.price}. Confirm exact version, set contents, original packing, batch condition and shipping quotation before ordering.`;
+  }
   const colorWords = [
     ["cyan", "cyan"],
     ["magenta", "magenta"],
@@ -201,6 +204,7 @@ export function findProductByRouteSlug(slug: string, products: Product[]) {
 }
 
 export function getProductSeoTitle(product: Product) {
+  if (product.supplyType === "original" || product.supplyType === "equipment") { return `${product.name} | EVE Toner`; }
   if (isHpIndigoInk(product)) {
     const modelText = getHpIndigoModelText(product);
     return `${modelText} Compatible HP Indigo ElectroInk Supplier | EVE Toner`;
@@ -211,6 +215,7 @@ export function getProductSeoTitle(product: Product) {
 }
 
 export function getProductMetaDescription(product: Product) {
+  if (product.supplyType === "original" || product.supplyType === "equipment") { return product.summary; }
   if (isHpIndigoInk(product)) {
     const modelText = getHpIndigoModelText(product);
     return `Bulk supply of compatible ${modelText} HP Indigo ElectroInk for digital press buyers. Export packing, model confirmation, OEM/ODM support and fast inquiry response from EVE Toner.`;
@@ -224,6 +229,7 @@ export function getProductMetaDescription(product: Product) {
 }
 
 export function getProductLongDescription(product: Product) {
+  if (product.supplyType === "original" || product.supplyType === "equipment") { return `${product.summary} ${product.features.join(". ")}. Please confirm the exact part code, regional version, packing and batch details with our team before ordering.`; }
   if (isHpIndigoInk(product)) {
     const modelText = getHpIndigoModelText(product);
 
@@ -241,6 +247,7 @@ export function getProductLongDescription(product: Product) {
 }
 
 export function getProductImageAlt(product: Product, imageIndex?: number) {
+  if (product.supplyType === "original" || product.supplyType === "equipment") { return `${product.name}${imageIndex ? ` image ${imageIndex}` : ""}`; }
   const modelText = getProductModelText(product);
   const category = getProductTypeText(product);
   if (isHpIndigoInk(product)) {
@@ -256,6 +263,13 @@ export function getProductImageAlt(product: Product, imageIndex?: number) {
 }
 
 export function getProductFaqs(product: Product) {
+  if (product.supplyType === "original" || product.supplyType === "equipment") {
+    return [
+      { question: "What should I confirm before ordering?", answer: "Send the exact machine model, part code, color, regional version, quantity and destination. We will confirm availability and the matching version." },
+      { question: "Can I request actual product photos?", answer: "Please request current batch photos, packing condition and set contents before confirming your order." },
+      { question: "Does the listed price include shipping?", answer: "Request a current quotation for your quantity and destination, including shipping and packing requirements." }
+    ];
+  }
   const modelText = getProductModelText(product);
   const productType = getProductTypeText(product);
 
