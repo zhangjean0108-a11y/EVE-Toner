@@ -67,7 +67,15 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
       title: seoPage.title,
       description: seoPage.description,
       alternates: {
-        canonical: `/products/${seoPage.slug}`
+        canonical: `/products/${seoPage.slug}`,
+        ...(seoPage.brand === "HP Indigo" && seoPage.country ? {
+          languages: {
+            "pt-BR": "/products/hp-indigo-ink-supplier-brazil",
+            "es-CL": "/products/hp-indigo-ink-supplier-chile",
+            "th-TH": "/products/hp-indigo-ink-supplier-thailand",
+            "de-DE": "/products/hp-indigo-ink-supplier-germany"
+          }
+        } : {})
       },
       openGraph: {
         title: seoPage.title,
@@ -648,6 +656,14 @@ function SeoLandingPageView({ page }: { page: SeoLandingPage }) {
           </nav>
         ) : null}
 
+        {page.brand === "HP Indigo" && page.country ? (
+          <nav className="container-page flex flex-wrap gap-4 pt-6 text-sm font-bold text-cyan-700" aria-label="HP Indigo markets">
+            <Link href="/products/hp-indigo-ink-supplier-brazil" hrefLang="pt-BR">Brasil · Português</Link>
+            <Link href="/products/hp-indigo-ink-supplier-chile" hrefLang="es-CL">Chile · Español</Link>
+            <Link href="/products/hp-indigo-ink-supplier-thailand" hrefLang="th-TH">ประเทศไทย · ไทย</Link>
+            <Link href="/products/hp-indigo-ink-supplier-germany" hrefLang="de-DE">Deutschland · Deutsch</Link>
+          </nav>
+        ) : null}
         <section className="border-b border-slate-200 py-12 md:py-16">
           <div className="container-page grid gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
             <div>
@@ -1166,6 +1182,10 @@ function getSeoLandingProducts(page: SeoLandingPage) {
     return brandMatches || categoryMatches;
   });
 
+  if (page.brand === "HP Indigo" && page.country) {
+    const featuredIds = ["1601829082310", "1601827592845", "1601948560679", "1602030634875", "1602030619949"];
+    return featuredIds.flatMap((id) => products.filter((product) => product.id === id));
+  }
   const fallbackProducts = relatedProducts.length ? relatedProducts : products;
 
   return fallbackProducts

@@ -752,11 +752,11 @@ export const seoLandingPages: SeoLandingPage[] = [
   "country": "Brazil",
   "quoteLabel": "Solicitar cotação",
   "keyword": "HP Indigo ink supplier Brazil",
-  "title": "Tinta compatível HP Indigo e peças para o Brasil | EVE Toner",
-  "description": "Tinta compatível HP Indigo e peças para gráficas e distribuidores no Brasil. A partir de 1 unidade, com revisão de compatibilidade e suporte técnico.",
-  "h1": "Tinta compatível HP Indigo e peças para o Brasil",
+  "title": "Tintas HP Indigo originais e compatíveis para o Brasil | EVE Toner",
+  "description": "Consulte tintas HP Indigo originais e compatíveis, identificadas em cada produto, e peças para o Brasil. Pedido a partir de 1 unidade, com confirmação de modelo e cotação de envio.",
+  "h1": "Tintas HP Indigo originais e compatíveis para o Brasil",
   "eyebrow": "A partir de 1 unidade · Suporte técnico",
-  "intro": "A EVE Toner fornece tinta compatível para HP Indigo e peças para gráficas, distribuidores e importadores no Brasil. Solicite tinta e peças na mesma cotação, a partir de 1 unidade na embalagem de venda indicada.",
+  "intro": "Consulte tintas HP Indigo originais e compatíveis, identificadas em cada produto, e peças para o Brasil. Pedido a partir de 1 unidade, com confirmação de modelo e cotação de envio.",
   "brand": "HP Indigo",
   "category": "Digital Press Ink",
   "relatedBrands": [
@@ -768,9 +768,17 @@ export const seoLandingPages: SeoLandingPage[] = [
     "Importadores"
   ],
   "modelExamples": [
-    "Q4132D — confirmar modelo da prensa e código da tinta"
+    "Q4132D · 6000 / 7000 / 7900 / 8000",
+    "3000–5900 Series 2",
+    "Q4291A · White · 1900g",
+    "Y8N08A · Calibration",
+    "Violet / Orange / Green"
   ],
   "sections": [
+    {
+      "title": "Originais e compatíveis: escolha pelo código",
+      "text": "As tintas originais HP estão identificadas como Original em cada produto. As alternativas compatíveis são identificadas separadamente. Consulte Q4132D, tinta branca Q4291A de 1900g, cores especiais e cartucho de calibração Y8N08A. Confirme modelo da prensa, cor, lote e disponibilidade antes de comprar."
+    },
     {
       "title": "Compatibilidade e orientação técnica",
       "text": "Envie o modelo da prensa, código da tinta, cores e configuração. Nossa equipe técnica confirma a compatibilidade e qualquer preparação necessária antes do uso."
@@ -786,8 +794,8 @@ export const seoLandingPages: SeoLandingPage[] = [
   ],
   "faqs": [
     {
-      "question": "A tinta é original HP?",
-      "answer": "Fornecemos alternativas compatíveis da EVE Toner. A compatibilidade deve ser confirmada para o modelo da prensa e o código da tinta."
+      "question": "Quais tintas HP Indigo estão disponíveis?",
+      "answer": "Há produtos originais e alternativas compatíveis, identificados individualmente. Envie o código, a cor e o modelo da prensa para confirmar a opção correta. Não substitua tipos de tinta sem orientação técnica."
     },
     {
       "question": "Posso comprar tinta e peças juntas?",

@@ -20,6 +20,8 @@ const PRIORITY_LANDING_PAGE_SLUGS = new Set([
   "hp-indigo-ink-supplier-ireland",
   "hp-indigo-ink-supplier-mexico",
   "hp-indigo-ink-supplier-chile",
+  "hp-indigo-ink-supplier-germany",
+  "hp-indigo-ink-supplier-thailand",
   "hp-indigo-ink-supplier-ecuador",
 
   "copier-spare-parts-supplier-africa-dealers",
