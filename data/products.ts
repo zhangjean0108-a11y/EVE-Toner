@@ -382,8 +382,8 @@ export const products: Product[] = [
     "price": "Contact for quote",
     "moq": "1 piece",
     "sold180": 0,
-    "image": "/images/products/ricoh-im2510-im4510-toner-placeholder.jpg",
-    "gallery": ["/images/products/ricoh-im2510-im4510-toner-placeholder.jpg"],
+    "image": "/images/products/ricoh-im2510-im4510-white-background.png",
+    "gallery": ["/images/products/ricoh-im2510-im4510-white-background.png"],
     "unit": "piece",
     "summary": "Compatible Ricoh IM2510 black toner cartridge with chip and a stated yield of 30,100 pages. Minimum order: 1 piece. Request a quote for 25-piece carton packing and destination-specific shipping.",
     "features": [
@@ -404,8 +404,8 @@ export const products: Product[] = [
     "price": "Contact for quote",
     "moq": "1 piece",
     "sold180": 0,
-    "image": "/images/products/ricoh-im2510-im4510-toner-placeholder.jpg",
-    "gallery": ["/images/products/ricoh-im2510-im4510-toner-placeholder.jpg"],
+    "image": "/images/products/ricoh-im2510-im4510-white-background.png",
+    "gallery": ["/images/products/ricoh-im2510-im4510-white-background.png"],
     "unit": "piece",
     "summary": "Compatible Ricoh IM4510 black toner cartridge with chip and a stated yield of 42,900 pages. Minimum order: 1 piece. Request a quote for 25-piece carton packing and destination-specific shipping.",
     "features": [
