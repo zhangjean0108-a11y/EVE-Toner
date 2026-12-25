@@ -45,6 +45,7 @@ export default function Home() {
           <div className="mx-auto max-w-[1600px]">
             <Image
               src="/images/eve-toner-christmas-greeting-2026.webp"
+              unoptimized
               alt="EVE TONER — Merry Christmas to our valued customers and partners. Thank you for your trust and support."
               width={2172}
               height={724}
