@@ -51,7 +51,7 @@ export default function Home() {
               sizes="(max-width: 1600px) 100vw, 1600px"
               className="block h-auto w-full"
               priority
-              quality={90}
+              quality={78}
             />
           </div>
         </section>
