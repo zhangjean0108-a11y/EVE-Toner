@@ -97,7 +97,7 @@ export default function Home() {
                   <MessageCircle size={18} /> {t("common.whatsapp")}
                 </a>
                 <a
-                  href="/images/konica-product-list.jpg"
+                  href="/catalog"
                   className="inline-flex h-12 items-center justify-center gap-2 rounded-md border border-[var(--brand-cyan)] bg-white px-3 text-sm font-black text-[var(--brand-cyan)] shadow-sm transition hover:bg-cyan-50 md:gap-3 md:px-6"
                 >
                   {t("common.downloadCatalog")} <Download size={17} />

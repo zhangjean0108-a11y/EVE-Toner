@@ -150,6 +150,7 @@ export function Header() {
                             </Link>
                           ))}
                         </div>
+                        <Link href="/catalog" className="mt-5 inline-flex font-bold text-[var(--brand-cyan)]">2026 Catalog by Brand →</Link>
                         <div className="mt-6 grid gap-3">
                           {dict.header.mega.advantages.map((advantage, index) => {
                             const AdvantageIcon = megaAdvantageIcons[index];
@@ -299,6 +300,7 @@ export function Header() {
               Call {company.phone}
             </a>
             <LanguageSwitcher compact />
+            <Link href="/catalog" onClick={() => setOpen(false)} className="rounded-md px-3 py-3 font-bold text-[var(--brand-cyan)]">2026 Catalog by Brand</Link>
           </nav>
         </div>
       ) : null}

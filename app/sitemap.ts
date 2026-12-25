@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { blogArticles } from "@/data/blogs";
+import { catalogBrands } from "@/data/catalog";
 import { products } from "@/data/products";
 import { seoLandingPages } from "@/data/seo-landing-pages";
 import { getProductCanonicalSlug } from "@/lib/product-seo";
@@ -147,5 +148,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.72
   }));
 
-  return [...staticRoutes, ...seoLandingRoutes, ...productRoutes, ...blogRoutes];
+  const catalogRoutes: MetadataRoute.Sitemap = [
+    { url: `${siteUrl}/catalog`, changeFrequency: "monthly", priority: 0.85 },
+    ...catalogBrands.map(brand => ({url: `${siteUrl}/catalog/${brand.slug}`, changeFrequency: "monthly" as const, priority: 0.7})),
+    ...catalogBrands.flatMap(brand => brand.pages.map(page => ({url: `${siteUrl}/catalog/${brand.slug}/${page.number}`, changeFrequency: "yearly" as const, priority: 0.5})))
+  ];
+  return [...staticRoutes, ...catalogRoutes, ...seoLandingRoutes, ...productRoutes, ...blogRoutes];
 }

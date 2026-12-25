@@ -242,6 +242,6 @@ export const contactLinks = [
   { icon: Globe2, label: "Facebook", value: "Facebook", href: company.facebookUrl },
   { icon: Mail, label: "Email", value: company.email, href: `mailto:${company.email}` },
   { icon: MapPin, label: "Address", value: company.address, href: "#contact" },
-  { icon: Download, label: "Catalog", value: "Download product catalog", href: "/images/konica-product-list.jpg" },
+  { icon: Download, label: "Catalog", value: "Download product catalog", href: "/catalog" },
   { icon: Send, label: "Contact", value: company.contact, href: "#contact" }
 ];
