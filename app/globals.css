@@ -599,3 +599,24 @@ textarea {
     font-size: 1.45rem;
   }
 }
+
+/* Display the customer's original portrait without compositing or cropping. */
+.hero-visual.hero-original-portrait {
+  min-height: 540px;
+  margin: 0;
+  transform: none;
+}
+.hero-portrait-frame {
+  position: relative;
+  width: 100%;
+  max-width: 360px;
+  aspect-ratio: 2 / 3;
+  margin: 0 auto;
+}
+.hero-portrait-frame img {
+  object-fit: contain;
+}
+@media (max-width: 767px) {
+  .hero-visual.hero-original-portrait { min-height: 0; }
+  .hero-portrait-frame { max-width: 320px; }
+}

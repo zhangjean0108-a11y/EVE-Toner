@@ -105,15 +105,15 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="hero-visual relative z-0 min-h-[455px]" aria-label={dict.home.hero.imageAlt}>
-              <div className="hero-banner-frame">
+            <div className="hero-visual hero-original-portrait relative z-0 min-h-[455px]" aria-label={dict.home.hero.imageAlt}>
+              <div className="hero-portrait-frame">
                 <Image
-                  src="/images/eve-home-banner-jean-qipao-2026.webp"
+                  src="/images/jean-original-portrait-2026.jpg"
                   unoptimized
-                  alt="EVE Toner representative with copier toner, printer and spare parts"
+                  alt="Original portrait of the EVE Toner representative"
                   fill
-                  sizes="(max-width: 768px) 100vw, 760px"
-                  className="object-cover object-[58%_50%]"
+                  sizes="(max-width: 768px) 100vw, 440px"
+                  className="object-contain"
                   priority
                   quality={78}
                 />
