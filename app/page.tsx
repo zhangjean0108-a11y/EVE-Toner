@@ -41,6 +41,20 @@ export default function Home() {
       <JsonLd />
       <Header />
       <main>
+        <section aria-label="Christmas greetings from EVE Toner" lang="en" className="bg-[#073c30]">
+          <div className="mx-auto max-w-[1600px]">
+            <Image
+              src="/images/eve-toner-christmas-greeting-2026.webp"
+              alt="EVE TONER — Merry Christmas to our valued customers and partners. Thank you for your trust and support."
+              width={2172}
+              height={724}
+              sizes="(max-width: 1600px) 100vw, 1600px"
+              className="block h-auto w-full"
+              priority
+              quality={90}
+            />
+          </div>
+        </section>
         <section className="hero-surface border-b border-[#d9e7ef]">
           <div className="hero-stage container-page grid min-h-[500px] items-start gap-4 py-5 md:gap-7 md:py-8 lg:grid-cols-[0.9fr_1.1fr]">
             <div className="hero-copy relative z-20 max-w-[590px] pt-0 md:pt-1">
