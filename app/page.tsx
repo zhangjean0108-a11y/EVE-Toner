@@ -108,15 +108,14 @@ export default function Home() {
             <div className="hero-visual relative z-0 min-h-[455px]" aria-label={dict.home.hero.imageAlt}>
               <div className="hero-banner-frame">
                 <Image
-                  src="/images/eve-home-banner-optimized.webp"
-                  alt="EVE Toner copier toner, powder and spare parts supply scene"
+                  src="/images/eve-home-banner-jean-qipao-2026.webp"
+                  unoptimized
+                  alt="EVE Toner representative with copier toner, printer and spare parts"
                   fill
                   sizes="(max-width: 768px) 100vw, 760px"
                   className="object-cover object-[58%_50%]"
                   priority
                   quality={78}
-                  placeholder="blur"
-                  blurDataURL="data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAQBACdASoYAA0APwForE6rJaQiMAgBYCAJYgCw7B9iKWQd9wKCGKkmAADhFpP3iv+SWkyY22Rjn796Xd4dt+kl+AIfnpxcIJ4Bp4QHKl/XfAcLECfwRaAxg42DfcHlhNmY/2sm0hdhNhI2DII7wGqAAAA="
                 />
               </div>
             </div>
